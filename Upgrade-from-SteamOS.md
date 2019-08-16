@@ -6,3 +6,5 @@ To add the repo, open up a terminal in the desktop and use the following command
 - ``echo "deb http://download.vaporos.net/vaporos/ brewmaster main non-free contrib" | sudo tee -a /etc/apt/sources.list.d/vaporos.list``
 - ``sudo apt-get update``
 - ``sudo apt-get install vaporos-packages``
+
+Now your system should be able to do all the same things as a fresh VaporOS installation.
